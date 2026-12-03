@@ -92,7 +92,7 @@ WAM이 주목받는 이유는 다음과 같다.
 - **Generalization:** 새로운 물체, 환경, embodiment에서 미래 변화에 대한 지식이 정책에 도움을 줄 수 있다.
 - **Planning:** 후보 행동의 결과를 예측해 실패를 회피하거나 더 나은 행동을 선택할 수 있다.
 
-![World Models in Robotics와 WAM의 관계](/assets/img/posts/about-vla/wam_motivation.png){: width="1781" height="883" }
+![World Models in Robotics와 WAM의 관계]({{ '/assets/img/posts/about-vla/wam_motivation.png' | relative_url }}){: width="1781" height="883" }
 _World model 연구 안에서 action-conditioned model, video world model, WAM이 차지하는 관계. 출처: [NVIDIA, The Rise of World-Action Models](https://developer.nvidia.com/blog/?p=117282)._
 
 [DreamZero](https://dreamzero0.github.io/), [Cosmos Policy](https://research.nvidia.com/labs/cosmos-lab/cosmos-policy/), [Cosmos 3](https://research.nvidia.com/labs/cosmos-lab/cosmos3/) 등은 video foundation model의 spatiotemporal knowledge를 robot control에 연결하는 서로 다른 접근을 보여준다. 다만 future prediction은 계산량을 늘리고, 잘못된 예측이 행동 오류로 이어질 수 있다는 새로운 위험도 만든다.
