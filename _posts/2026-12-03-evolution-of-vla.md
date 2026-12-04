@@ -55,7 +55,7 @@ $$
 \sim p_\theta(\cdot \mid o_t, s_t, l)
 $$
 
-<iframe src="{{ '/assets/img/posts/about-vla/wam_architecture.html' | relative_url }}" title="A comparison of VLA, action-conditioned world models, and World Action Models" width="100%" height="620" loading="lazy" scrolling="no" style="border: 0; background: white;"></iframe>
+<iframe src="{{ '/assets/img/posts/about-vla/wam_architecture.html' | relative_url }}" title="A comparison of VLA, action-conditioned world models, and World Action Models" width="100%" height="620" loading="lazy" scrolling="no" style="display: block; width: 100%; max-width: 100%; border: 0; background: white; overflow: hidden;"></iframe>
 
 _A simple way to distinguish direct action prediction, action-conditioned world models, and joint-prediction WAMs._
 
@@ -76,7 +76,7 @@ It compares three setups:
 - In the **Agentic Policy**, a persistent context retains observations, plans, actions, and execution feedback.
 - In the **Orchestrated Policy**, a specialized Cosmos policy proposes actions and Astra reviews, edits, or replaces them.
 
-<iframe src="{{ '/assets/img/posts/about-vla/astranomy_architectures.html' | relative_url }}" title="Direct, Agentic, and Orchestrated policy architectures in Astranomy" width="100%" height="690" loading="lazy" scrolling="no" style="border: 0; background: white;"></iframe>
+<iframe src="{{ '/assets/img/posts/about-vla/astranomy_architectures.html' | relative_url }}" title="Direct, Agentic, and Orchestrated policy architectures in Astranomy" width="100%" height="690" loading="lazy" scrolling="no" style="display: block; width: 100%; max-width: 100%; border: 0; background: white; overflow: hidden;"></iframe>
 
 _The three policy configurations studied in [Astranomy](https://research.nvidia.com/labs/srl/projects/astranomy/)._
 
